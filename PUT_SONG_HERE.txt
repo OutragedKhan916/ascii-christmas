@@ -1,0 +1,5 @@
+Drop your song into this folder and name it:  song.mp3
+(song.ogg or song.wav also work)
+
+To start at the chorus, open mei_mei.py and set SONG_START near the top,
+e.g. SONG_START = 47.0   (seconds into the song)

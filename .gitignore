@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+mei_mei.mp4
+# copyrighted music - add your own locally, don't commit it
+song.mp3
+song.ogg
+song.wav
+song.m4a

@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Play Mei Mei",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/mei_mei.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Save MP4 (with song)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/mei_mei.py",
+      "args": ["--save"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
